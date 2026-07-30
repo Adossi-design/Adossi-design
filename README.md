@@ -5,7 +5,7 @@
 ### Aspiring AI Engineer · Machine Learning & Software Engineering
 
 [🌐 Portfolio](https://my-personal-website-eta-seven.vercel.app) •
-[LinkedIn](https://linkedin.com/in/fred-adossi-640a59345) •
+[LinkedIn](https://linkedin.com/in/fred-william-adossi-640a59345) •
 [Instagram](https://instagram.com/adossifredwilliam) •
 [Email](mailto:f.adossi@alustudent.com)
 
@@ -133,7 +133,7 @@ My portfolio, built with TypeScript and deployed on Vercel.
 
 - 📧 **Email:** [f.adossi@alustudent.com](mailto:f.adossi@alustudent.com)
 - 🌐 **Portfolio:** [my-personal-website-eta-seven.vercel.app](https://my-personal-website-eta-seven.vercel.app)
-- 💼 **LinkedIn:** [in/fred-adossi-640a59345](https://linkedin.com/in/fred-adossi-640a59345)
+- 💼 **LinkedIn:** [in/fred-william-adossi-640a59345](https://linkedin.com/in/fred-william-adossi-640a59345)
 - 📸 **Instagram:** [@adossifredwilliam](https://instagram.com/adossifredwilliam)
 - 📍 **Location:** Kicukiro, Kigali, Rwanda
 

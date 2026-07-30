@@ -107,11 +107,15 @@ My portfolio, built with TypeScript and deployed on Vercel.
 
 ### 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Adossi-design&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Adossi-design&theme=github_dark)
 
 ### 🧠 Top Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Adossi-design&layout=compact&theme=dark&hide_border=true&langs_count=8)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Adossi-design&theme=github_dark)
+
+### 📅 Contribution Activity
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Adossi-design&theme=github-dark&hide_border=true&area=true)
 
 ---
 

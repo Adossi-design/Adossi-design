@@ -101,9 +101,9 @@ My portfolio, built with TypeScript and deployed on Vercel.
 
 ## 📈 GitHub Performance
 
-### 🔥 Contribution Streak
+### 🔥 Overview
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Adossi-design&theme=dark&hide_border=true&border_radius=8)](https://git.io/streak-stats)
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Adossi-design&theme=github_dark)
 
 ### 📊 GitHub Stats
 

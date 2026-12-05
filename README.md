@@ -71,9 +71,9 @@ status:    Open to collaborate 🤝
 <td width="50%" valign="top">
 
 ### 🩺 Beral Care
-**The problem:** patients lose their medical papers and often cannot reach their own treatment history when their doctor is away.
+**Problem:** Patients often lose their medical papers. When their doctor is unavailable, they may have no access to their own treatment history.
 
-**The solution:** a telemedicine platform where patients own their records and choose which doctors can read them. It also works over **USSD** for basic phones with no internet.
+**Solution:** A telemedicine platform on which patients hold their own medical records and decide which doctors may read them. Its core services also work over **USSD**, on basic phones without internet.
 
 <a href="https://beral-care.vercel.app"><img src="https://img.shields.io/badge/Live_App-10b981?style=flat-square&logo=vercel&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/Healthcare-064e3b?style=flat-square" />
@@ -84,9 +84,9 @@ status:    Open to collaborate 🤝
 <td width="50%" valign="top">
 
 ### 🛒 Toumaï Market
-**The problem:** sellers in Chad are hard to find, and buyers walk around markets without knowing who sells what.
+**Problem:** Many food producers in Chad cannot reach buyers beyond their local market. Buyers, in turn, do not know who sells a product or at what price.
 
-**The solution:** a phone-first marketplace with listings, multi-seller checkout, order tracking, live chat, verified reviews and a Gemini assistant that searches the catalog.
+**Solution:** A web marketplace on which producers sell directly to buyers. It offers product listings, order tracking, live chat, verified reviews and a Gemini assistant that searches the catalogue.
 
 <a href="https://toumai-market.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-10b981?style=flat-square&logo=render&logoColor=white" /></a>
 <a href="https://github.com/Adossi-design/Smart-Farm"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" /></a>
@@ -99,9 +99,9 @@ status:    Open to collaborate 🤝
 <td width="50%" valign="top">
 
 ### 💬 African Medical QA Assistant
-**The problem:** general chatbots can give fluent but invented medical answers, and reliable health information for African contexts is hard to find.
+**Problem:** Reliable health information suited to African contexts is difficult to find. General chatbots can produce fluent answers that contain invented medical claims.
 
-**The solution:** a fine-tuned Transformer retrieval model on the pan-African **AfriMed-QA** dataset that answers only from expert-written records.
+**Solution:** A fine-tuned Transformer model that retrieves human-written answers from the **AfriMed-QA** dataset. It generates no medical text of its own and declines questions it cannot answer reliably.
 
 <a href="https://african-medical-assistant.streamlit.app"><img src="https://img.shields.io/badge/Live_App-10b981?style=flat-square&logo=streamlit&logoColor=white" /></a>
 <a href="https://github.com/Adossi-design/African-Medical-Question-Answering-Assistant"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" /></a>
@@ -112,9 +112,9 @@ status:    Open to collaborate 🤝
 <td width="50%" valign="top">
 
 ### 🌾 Rice Leaf Disease Classifier
-**The problem:** farmers often cannot tell which disease is on a leaf, and no expert is nearby to ask.
+**Problem:** Farmers often cannot identify the disease affecting a rice leaf, and no expert is available nearby. A wrong guess costs time, money and part of the harvest.
 
-**The solution:** a full MLOps pipeline with a fine-tuned MobileNetV2, bulk image upload, retraining from the interface, monitoring and load testing.
+**Solution:** A fine-tuned MobileNetV2 that identifies four rice diseases from a photograph. The pipeline includes bulk upload, retraining from the interface, monitoring and load testing.
 
 <a href="https://huggingface.co/spaces/Fred-William/rice-disease-classifier"><img src="https://img.shields.io/badge/Live_App-10b981?style=flat-square&logo=huggingface&logoColor=white" /></a>
 <a href="https://github.com/Adossi-design/rice_diseases_classifier"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" /></a>
@@ -127,9 +127,9 @@ status:    Open to collaborate 🤝
 <td width="50%" valign="top">
 
 ### 🤰 Maternal Health Risk Prediction
-**The problem:** many pregnancy deaths are preventable, but rural clinics lack specialists to spot high-risk mothers early.
+**Problem:** Many pregnancy-related deaths are preventable when risk is detected early. Where specialists are scarce, warning signs often go unnoticed.
 
-**The solution:** a production-style service that predicts risk from six simple vital signs, with a versioned API and tested code.
+**Solution:** A service that classifies a mother's risk as low, medium or high from six vital signs. It is served through a versioned API.
 
 <a href="https://github.com/Adossi-design/Maternal_Health_Risk_Prediction"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/FastAPI-064e3b?style=flat-square" />
@@ -139,13 +139,29 @@ status:    Open to collaborate 🤝
 <td width="50%" valign="top">
 
 ### 🌽 Maize Leaf Disease Classification
-**The problem:** undetected maize diseases cause heavy losses for smallholder farmers.
+**Problem:** Maize leaf diseases that go undetected cause serious crop losses for farmers.
 
-**The solution:** classical models compared with a CNN and MobileNetV2 transfer learning on 4,188 leaf images, with an analysis of where each model fails.
+**Solution:** A comparison of traditional machine learning with deep learning on 4,188 leaf images across four classes, including an analysis of where and why the models fail.
 
 <a href="https://github.com/Adossi-design/Maize_Leaf-Disease_Classification"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/TensorFlow-064e3b?style=flat-square" />
 <img src="https://img.shields.io/badge/Computer_Vision-064e3b?style=flat-square" />
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🚜 Maize Season Simulator
+**Problem:** In Chad, most families depend on farming, and one wrong or late decision can cost them part of the harvest. Many farmers begin a season without knowing what it will cost or what they risk losing.
+
+**Solution:** A simulated maize farm in southern Chad where a season can be practised without risking money. A reinforcement learning agent, trained with **DQN, REINFORCE, PPO and A2C**, plays the farmer. A 3D view lets users watch the agent or manage the season themselves.
+
+<a href="https://drive.google.com/file/d/1wkSQx9gGliMMJHLGk8aYo_NG_LOKmGAY/view?usp=sharing"><img src="https://img.shields.io/badge/Demo_Video-10b981?style=flat-square&logo=googledrive&logoColor=white" /></a>
+<a href="https://github.com/Adossi-design/adossi_fred_william_rl_summative"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" /></a>
+<img src="https://img.shields.io/badge/Reinforcement_Learning-064e3b?style=flat-square" />
+<img src="https://img.shields.io/badge/TorchRL-064e3b?style=flat-square" />
+<img src="https://img.shields.io/badge/Three.js-064e3b?style=flat-square" />
 
 </td>
 </tr>
@@ -157,10 +173,10 @@ status:    Open to collaborate 🤝
 
 | Project | What it does |
 |---|---|
-| 🏥 [Malaria Diagnosis](https://github.com/Adossi-design/Malaria-Diagnosis) | Image classification model that detects malaria from cell images |
-| 🏙️ [Kigali City Services](https://github.com/Adossi-design/Kigali_City_Service_App) | Flutter and Firebase app to find, map and review services in Kigali |
-| ⚡ [Tetouan Power Forecast](https://github.com/Adossi-design/tetouan-power-forecast) | Time series forecasting of city electricity consumption |
-| 🧮 [Math Homework Helper](https://math-ai-helper.vercel.app) | AI tutor that explains math step by step in English and French |
+| 🏥 [Malaria Diagnosis](https://github.com/Adossi-design/Malaria-Diagnosis) | Classifies cell images to detect malaria |
+| 🏙️ [Kigali City Services](https://github.com/Adossi-design/Kigali_City_Service_App) | A Flutter and Firebase app for finding, mapping and reviewing services in Kigali |
+| ⚡ [Tetouan Power Forecast](https://github.com/Adossi-design/tetouan-power-forecast) | Forecasts the electricity consumption of the city of Tetouan from time series data |
+| 🧮 [Math Homework Helper](https://math-ai-helper.vercel.app) | An AI tutor that explains mathematics step by step in English and French |
 | 🌐 [Personal Website](https://my-personal-website-eta-seven.vercel.app) | My portfolio, built with TypeScript |
 
 </details>
@@ -193,9 +209,9 @@ status:    Open to collaborate 🤝
 <tr>
 <td>
 
-I care most about **healthcare and agriculture**. In Chad, where I grew up, many farmers still use outdated methods that limit their harvests, and many people struggle to reach good health information.
+My main interests are **healthcare and agriculture**. In Chad, where I grew up, many farmers still rely on outdated methods that limit their harvests, and many people cannot easily obtain reliable health information.
 
-My long-term goal is to return home and train ordinary people to use AI in **farming, health, education and small business**.
+My long-term goal is to return to Chad and train people to use AI in **farming, health, education and small business**.
 
 </td>
 </tr>

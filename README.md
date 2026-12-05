@@ -36,9 +36,9 @@ I am open to any opportunity or collaboration, remotely or on site.
 ### 🩺 Beral Care
 *A telemedicine platform in which patients own their medical records.*
 
-**Problem.** Patients often lose the paper records of their consultations. They also forget over time which condition they had and which medicine they received. When the treating doctor is unavailable, a patient may be unable to obtain their own treatment history and must wait to receive care.
+**Problem:** Patients often lose the paper records of their consultations. They also forget over time which condition they had and which medicine they received. When the treating doctor is unavailable, a patient may be unable to obtain their own treatment history and must wait to receive care.
 
-**Solution.** Beral Care keeps the complete medical history of each patient in one secure place that belongs to the patient. A doctor can read a record only after the patient grants access. Patients can request consultations with a doctor of their choice. Two AI assistants support the care. One explains diagnoses and medicines to patients in plain language. The other helps doctors during consultations with possible diagnoses, drug interactions and dosing. The doctor assistant can read a history only after the patient has approved that doctor. The core services also work over USSD, which allows people with a basic phone and no internet connection to use the platform.
+**Solution:** Beral Care keeps the complete medical history of each patient in one secure place that belongs to the patient. A doctor can read a record only after the patient grants access. Patients can request consultations with a doctor of their choice. Two AI assistants support the care. One explains diagnoses and medicines to patients in plain language. The other helps doctors during consultations with possible diagnoses, drug interactions and dosing. The doctor assistant can read a history only after the patient has approved that doctor. The core services also work over USSD, which allows people with a basic phone and no internet connection to use the platform.
 
 <a href="https://beral-care.vercel.app"><img src="https://img.shields.io/badge/Live_App-10b981?style=flat-square&logo=vercel&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/React-064e3b?style=flat-square" />
@@ -50,9 +50,9 @@ I am open to any opportunity or collaboration, remotely or on site.
 ### 🛒 Toumaï Market
 *An online marketplace that connects food producers in Chad directly with buyers.*
 
-**Problem.** Many farmers, fishers and other food producers in Chad sell only at their local market because buyers in other towns cannot see their products. Buyers face the opposite difficulty. They must travel to the market without knowing who sells the product they need or at what price.
+**Problem:** Many farmers, fishers and other food producers in Chad sell only at their local market because buyers in other towns cannot see their products. Buyers face the opposite difficulty. They must travel to the market without knowing who sells the product they need or at what price.
 
-**Solution.** Toumaï Market allows any producer to publish a product with its photo, price, quantity and town so that buyers across the country can find it. Buyers can compare offers, order from several sellers in one checkout and follow each order until delivery. A live chat connects both sides before and after a purchase. Reviews can only come from buyers whose order was delivered. An AI assistant answers questions about products and farming and searches the live catalogue. The interface is designed for mobile phones first.
+**Solution:** Toumaï Market allows any producer to publish a product with its photo, price, quantity and town so that buyers across the country can find it. Buyers can compare offers, order from several sellers in one checkout and follow each order until delivery. A live chat connects both sides before and after a purchase. Reviews can only come from buyers whose order was delivered. An AI assistant answers questions about products and farming and searches the live catalogue. The interface is designed for mobile phones first.
 
 <a href="https://toumai-market.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-10b981?style=flat-square&logo=render&logoColor=white" /></a>
 <a href="https://github.com/Adossi-design/Smart-Farm"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" /></a>
@@ -64,11 +64,11 @@ I am open to any opportunity or collaboration, remotely or on site.
 ### 🚜 Maize Season Simulator
 *A simulated maize farm where farming decisions can be practised without financial risk.*
 
-**Problem.** In Chad most families depend on farming. A single rainy season often decides whether a family will have enough food. Many farmers begin a season without knowing its full cost. One late or wrong decision on fertiliser, weeding or disease control can cost them a large part of the harvest.
+**Problem:** In Chad most families depend on farming. A single rainy season often decides whether a family will have enough food. Many farmers begin a season without knowing its full cost. One late or wrong decision on fertiliser, weeding or disease control can cost them a large part of the harvest.
 
-**Solution.** The simulator reproduces a half-hectare maize farm near Moundou in southern Chad over an 18-week season, using real rainfall data and agronomic guidance from the region. Each week the farmer chooses among eight actions such as fertilising, weeding, irrigating, spraying or scouting the field with a disease-detecting drone. A reinforcement learning agent was trained to play the farmer with four methods, DQN, REINFORCE, PPO and A2C. A 3D viewer allows users to watch the trained agent or to manage the season themselves and receive feedback on each choice.
+**Solution:** The simulator reproduces a half-hectare maize farm near Moundou in southern Chad over an 18-week season, using real rainfall data and agronomic guidance from the region. Each week the farmer chooses among eight actions such as fertilising, weeding, irrigating, spraying or scouting the field with a disease-detecting drone. A reinforcement learning agent was trained to play the farmer with four methods, DQN, REINFORCE, PPO and A2C. A 3D viewer allows users to watch the trained agent or to manage the season themselves and receive feedback on each choice.
 
-**Results.** The best agent, trained with PPO, reached an average yield of 2.66 tonnes per hectare on 100 unseen seasons. It learned expert habits by itself, such as fertilising in the first weeks and weeding early, guided only by the profit of the season.
+**Results:** The best agent, trained with PPO, reached an average yield of 2.66 tonnes per hectare on 100 unseen seasons. It learned expert habits by itself, such as fertilising in the first weeks and weeding early, guided only by the profit of the season.
 
 <a href="https://drive.google.com/file/d/1wkSQx9gGliMMJHLGk8aYo_NG_LOKmGAY/view?usp=sharing"><img src="https://img.shields.io/badge/Demo_Video-10b981?style=flat-square&logo=googledrive&logoColor=white" /></a>
 <a href="https://github.com/Adossi-design/adossi_fred_william_rl_summative"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" /></a>
@@ -79,11 +79,11 @@ I am open to any opportunity or collaboration, remotely or on site.
 ### 💬 African Medical Question Answering Assistant
 *An assistant that answers health questions only with answers written by people.*
 
-**Problem.** Reliable health information that fits African contexts is difficult to find. General chatbots write fluent answers, but these answers can contain medical claims that are invented and therefore dangerous.
+**Problem:** Reliable health information that fits African contexts is difficult to find. General chatbots write fluent answers, but these answers can contain medical claims that are invented and therefore dangerous.
 
-**Solution.** The assistant matches the question of a user with the closest question in AfriMed-QA, a pan-African medical dataset and returns the answer that a human wrote for it. It never generates medical text of its own. A confidence threshold makes the assistant decline questions that it cannot match reliably, including questions that are not about health.
+**Solution:** The assistant matches the question of a user with the closest question in AfriMed-QA, a pan-African medical dataset and returns the answer that a human wrote for it. It never generates medical text of its own. A confidence threshold makes the assistant decline questions that it cannot match reliably, including questions that are not about health.
 
-**Results.** Fine-tuning the Transformer model raised the mean reciprocal rank on validation questions from 0.71 to about 0.83. It did not improve results on the harder test questions written by experts, where the score remained near 0.37.
+**Results:** Fine-tuning the Transformer model raised the mean reciprocal rank on validation questions from 0.71 to about 0.83. It did not improve results on the harder test questions written by experts, where the score remained near 0.37.
 
 <a href="https://african-medical-assistant.streamlit.app"><img src="https://img.shields.io/badge/Live_App-10b981?style=flat-square&logo=streamlit&logoColor=white" /></a>
 <a href="https://github.com/Adossi-design/African-Medical-Question-Answering-Assistant"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" /></a>
@@ -93,11 +93,11 @@ I am open to any opportunity or collaboration, remotely or on site.
 ### 🌾 Rice Leaf Disease Classifier
 *A deployed machine learning system that identifies rice diseases from a photograph.*
 
-**Problem.** Bacterial blight, blast, brown spot and tungro can destroy a large part of a rice field, yet most of them can be managed when they are identified early. Many farmers cannot tell these diseases apart and have no expert nearby. Because each disease requires a different response, a wrong guess costs time, money and part of the harvest.
+**Problem:** Bacterial blight, blast, brown spot and tungro can destroy a large part of a rice field, yet most of them can be managed when they are identified early. Many farmers cannot tell these diseases apart and have no expert nearby. Because each disease requires a different response, a wrong guess costs time, money and part of the harvest.
 
-**Solution.** A MobileNetV2 model fine-tuned on about 5,900 labelled images identifies the disease from a single leaf photograph and reports its confidence for each class. The deployed application also lets users upload new labelled images, retrain the model from the interface and monitor the health of the service.
+**Solution:** A MobileNetV2 model fine-tuned on about 5,900 labelled images identifies the disease from a single leaf photograph and reports its confidence for each class. The deployed application also lets users upload new labelled images, retrain the model from the interface and monitor the health of the service.
 
-**Results.** The model reaches about 89 percent accuracy on the held-out test set.
+**Results:** The model reaches about 89 percent accuracy on the held-out test set.
 
 <a href="https://huggingface.co/spaces/Fred-William/rice-disease-classifier"><img src="https://img.shields.io/badge/Live_App-10b981?style=flat-square&logo=huggingface&logoColor=white" /></a>
 <a href="https://github.com/Adossi-design/rice_diseases_classifier"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" /></a>
@@ -108,11 +108,11 @@ I am open to any opportunity or collaboration, remotely or on site.
 ### 🌽 Maize Leaf Disease Classification
 *A study of which models best detect maize leaf diseases and why they fail.*
 
-**Problem.** Maize is a staple crop across Africa. Leaf diseases that go undetected cause serious losses for farmers. Before a detection tool can be trusted, it is necessary to know which approach works best and where it makes mistakes.
+**Problem:** Maize is a staple crop across Africa. Leaf diseases that go undetected cause serious losses for farmers. Before a detection tool can be trusted, it is necessary to know which approach works best and where it makes mistakes.
 
-**Solution.** The project compares traditional machine learning models built on colour and shape features with a convolutional neural network and a fine-tuned MobileNetV2. All models classify 4,188 leaf images into common rust, blight, gray leaf spot and healthy leaves. The analysis also examines which diseases the models confuse most often and why.
+**Solution:** The project compares traditional machine learning models built on colour and shape features with a convolutional neural network and a fine-tuned MobileNetV2. All models classify 4,188 leaf images into common rust, blight, gray leaf spot and healthy leaves. The analysis also examines which diseases the models confuse most often and why.
 
-**Results.** The fine-tuned MobileNetV2 performed best with 93.2 percent accuracy and a macro F1 score of 0.91.
+**Results:** The fine-tuned MobileNetV2 performed best with 93.2 percent accuracy and a macro F1 score of 0.91.
 
 <a href="https://github.com/Adossi-design/Maize_Leaf-Disease_Classification"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/TensorFlow-064e3b?style=flat-square" />
@@ -121,11 +121,11 @@ I am open to any opportunity or collaboration, remotely or on site.
 ### 🤰 Maternal Health Risk Prediction
 *A service that estimates pregnancy risk from simple vital signs.*
 
-**Problem.** Many deaths related to pregnancy and childbirth can be prevented when risk is detected early. In rural areas where specialists are scarce, warning signs often go unnoticed until it is too late.
+**Problem:** Many deaths related to pregnancy and childbirth can be prevented when risk is detected early. In rural areas where specialists are scarce, warning signs often go unnoticed until it is too late.
 
-**Solution.** The service classifies the risk of a mother as low, medium or high from six vital signs that any clinic or community health worker can measure, including age, blood pressure, blood sugar and heart rate. The model is served through a versioned API with automated tests, which makes it ready to connect to other health systems.
+**Solution:** The service classifies the risk of a mother as low, medium or high from six vital signs that any clinic or community health worker can measure, including age, blood pressure, blood sugar and heart rate. The model is served through a versioned API with automated tests, which makes it ready to connect to other health systems.
 
-**Results.** The model reaches about 85 percent accuracy and a macro F1 score of 0.86 on the test set.
+**Results:** The model reaches about 85 percent accuracy and a macro F1 score of 0.86 on the test set.
 
 <a href="https://github.com/Adossi-design/Maternal_Health_Risk_Prediction"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/scikit--learn-064e3b?style=flat-square" />

@@ -26,7 +26,7 @@ I am open to any opportunity or collaboration, whether remote or on site.
 - **Software Engineer, FARUMASI** at E-PHARMA Services Rwanda, April 2025 to present
 - **Second place, Claude Builder Club Hackathon** 2026, for an AI solution with social impact
 - **Machine Learning Intern, CodeAlpha** 2026, three projects delivered and a letter of recommendation received
-- **Data Analysis Intern, MTN MoMo Rwanda** 2024
+- **Data Analysis Intern, MTN MoMo Rwanda** 2025
 - **Co-founder, BeralShopp**, an online store that serves customers across Africa
 
 ---

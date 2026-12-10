@@ -28,6 +28,7 @@ I am open to any opportunity or collaboration, whether remote or on site.
 - **Machine Learning Intern, CodeAlpha** 2026, three projects delivered and a letter of recommendation received
 - **Data Analysis Intern, MTN MoMo Rwanda** 2025
 - **Co-founder, BeralShopp**, an online store that serves customers across Africa
+- **Software Engineer and Field Research Intern, Afri-Farmers Market** Rwanda, October to December 2025, field research with farmers and web development as part of a team
 
 ---
 
